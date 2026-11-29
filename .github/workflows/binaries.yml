@@ -33,7 +33,7 @@ jobs:
           - os: windows-latest
             artefact: ytdlweb-windows-x86_64
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
 
       - uses: actions/setup-python@v7
         with:
